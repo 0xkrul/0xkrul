@@ -15,5 +15,3 @@ software dev with a pretty strong interest in **reverse engineering, systems pro
 **Tools & Platforms**
 
 `Git` · `Linux` · `Docker` · `IDA` · `Cheat Engine` · `Node.js` · `Playwright` · `Selenium` · `REST APIs` · `GitHub Actions`
-
----
