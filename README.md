@@ -8,6 +8,8 @@
 
 software dev with a pretty strong interest in **reverse engineering, systems programming, backend development, and automation**.
 
+dc : @altsyscall
+
 **Languages**
 
 `C++` · `C` · `Python` · `JavaScript` · `TypeScript` · `PHP` · `SQL` · `ARM64 Assembly`
